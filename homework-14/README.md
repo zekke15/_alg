@@ -112,11 +112,7 @@ Lean 遵循 **命題即型別（Propositions as Types）**：
 
 第六週我主要理解 Lambda 表達式如何被 Python 解譯器解析與化簡，並透過測試比對輸出。第十四週學到 Lean 的 `fun`、型別、`theorem`、`by`、`rfl`，理解「算出一個答案」和「證明對所有符合條件的值都成立」的差異。我也注意到 Lean 是有型語言，不能直接把無型 Lambda Calculus 的所有表達式照搬，例如自我套用 `x x` 在一般簡單型別設定下無法直接表達。
 
-## 八、AI 使用說明
-
-本專案由 ChatGPT 協助設計架構、撰寫 Lean 範例、定理、中文 README 與測試清單。使用者仍須閱讀各項證明、在 VS Code 安裝 Lean 4、實際執行 `lake build`、修正可能的版本差異，並截圖記錄測試。AI 產生的程式碼不能取代 Lean 核心的編譯與證明驗證。
-
-## 九、參考資料
+## 八、參考資料
 
 1. 第六週原始專案：https://github.com/zekke15/_alg/tree/main/homework-6
 2. 老師第十四週參考：https://github.com/ccc115a/alg/tree/main/_more/homework/week14-lean
