@@ -1,0 +1,11 @@
+[Case A] (x OR y) AND NOT x
+  1. x=False, y=False -> False
+  2. x=False, y=True -> True
+  Result: SAT | checked 2/4
+
+[Case B] (x OR y) AND NOT x AND NOT y
+  1. x=False, y=False -> False
+  2. x=False, y=True -> False
+  3. x=True, y=False -> False
+  4. x=True, y=True -> False
+  Result: UNSAT | checked 4/4

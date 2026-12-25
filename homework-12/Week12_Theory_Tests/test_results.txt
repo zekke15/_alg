@@ -1,0 +1,14 @@
+test_accept (test_theory.TestDFA.test_accept) ... ok
+test_reject (test_theory.TestDFA.test_reject) ... ok
+test_accept (test_theory.TestGrammar.test_accept) ... ok
+test_reject (test_theory.TestGrammar.test_reject) ... ok
+test_assignments_count_and_order (test_theory.TestSAT.test_assignments_count_and_order) ... ok
+test_sat_has_one_solution (test_theory.TestSAT.test_sat_has_one_solution) ... ok
+test_sat_report (test_theory.TestSAT.test_sat_report) ... ok
+test_unsat_has_no_solution (test_theory.TestSAT.test_unsat_has_no_solution) ... ok
+test_unsat_report (test_theory.TestSAT.test_unsat_report) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
