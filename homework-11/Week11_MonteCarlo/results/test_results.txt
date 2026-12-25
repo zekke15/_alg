@@ -1,0 +1,15 @@
+test_derivative (test_numerical.TestWeek11.test_derivative) ... ok
+test_dimensions_mc (test_numerical.TestWeek11.test_dimensions_mc) ... ok
+test_dimensions_riemann (test_numerical.TestWeek11.test_dimensions_riemann) ... ok
+test_gradient (test_numerical.TestWeek11.test_gradient) ... ok
+test_integral_nd (test_numerical.TestWeek11.test_integral_nd) ... ok
+test_integrate_1d (test_numerical.TestWeek11.test_integrate_1d) ... ok
+test_invalid_inputs (test_numerical.TestWeek11.test_invalid_inputs) ... ok
+test_monte_carlo_1d (test_numerical.TestWeek11.test_monte_carlo_1d) ... ok
+test_monte_carlo_nd (test_numerical.TestWeek11.test_monte_carlo_nd) ... ok
+test_zero_volume (test_numerical.TestWeek11.test_zero_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.691s
+
+OK
