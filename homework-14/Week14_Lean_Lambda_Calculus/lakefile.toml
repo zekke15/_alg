@@ -1,0 +1,6 @@
+name = "week14_lambda_calculus"
+version = "0.1.0"
+defaultTargets = ["Week14Lambda"]
+
+[[lean_lib]]
+name = "Week14Lambda"
